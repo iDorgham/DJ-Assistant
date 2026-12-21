@@ -12,11 +12,11 @@
   },
   "dependencies": {
     "@dj-assistant/shared": "workspace:*",
-    "fastify": "^5.12.8"
+    "fastify": "^5.12.10"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "tsx": "^4.19.2",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3"
   }
 }
